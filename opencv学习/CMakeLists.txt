@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.16)
+project(example LANGUAGES CXX)
+find_package(OpenCV REQUIRED)
+add_executable(out1 test1.cpp)
+target_link_libraries(out1 PRIVATE ${OpenCV_LIBS})
